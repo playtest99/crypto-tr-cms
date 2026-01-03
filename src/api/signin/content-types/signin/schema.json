@@ -1,0 +1,27 @@
+{
+  "kind": "singleType",
+  "collectionName": "signins",
+  "info": {
+    "singularName": "signin",
+    "pluralName": "signins",
+    "displayName": "Signin"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "button": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "ip_lists",
+  "info": {
+    "singularName": "ip-list",
+    "pluralName": "ip-lists",
+    "displayName": "Ip List"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "ipNumber": {
+      "type": "string"
+    }
+  }
+}

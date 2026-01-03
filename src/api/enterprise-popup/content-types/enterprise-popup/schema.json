@@ -1,0 +1,24 @@
+{
+  "kind": "singleType",
+  "collectionName": "enterprise_popups",
+  "info": {
+    "singularName": "enterprise-popup",
+    "pluralName": "enterprise-popups",
+    "displayName": "Enterprise Popup"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "customerServiceTitle": {
+      "type": "string"
+    }
+  }
+}
